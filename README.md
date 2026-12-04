@@ -21,6 +21,8 @@ I build focused web tools and searchable databases under **TRACER RECART**, with
 <h3><a href="https://tunnel.tracerrecart.com">Tunnel Doctor</a></h3>
 <p>Local diagnostics for Cloudflare Tunnel errors, with actionable checks for DNS, TLS, 502, and 1033 issues.</p>
 <p>本地分析隧道日志，提供可执行的网络排查步骤。</p>
+<p><strong>Troubleshooting guides:</strong> <a href="https://tunnel.tracerrecart.com/cloudflared-1033/">Error 1033</a> · <a href="https://tunnel.tracerrecart.com/cloudflare-tunnel-502/">Error 502</a><br />
+<strong>中文排障：</strong> <a href="https://tunnel.tracerrecart.com/zh/cloudflared-1033/">1033</a> · <a href="https://tunnel.tracerrecart.com/zh/cloudflare-tunnel-502/">502</a></p>
 <sub>NETWORK DIAGNOSTICS · FREE</sub>
 </td>
 </tr>
