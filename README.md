@@ -42,8 +42,15 @@ I build focused web tools and searchable databases under **TRACER RECART**, with
 </tr>
 </table>
 
-**Also building:** [Mac LCV Database](https://maclcv.tracerrecart.com), a searchable guide to app compatibility on older macOS versions.  
-**更多作品：** 查询旧版 macOS 的应用兼容性与可用版本。
+### Apps for an older Mac / 旧版 macOS 应用查询
+
+I maintain [Mac LCV Database](https://maclcv.tracerrecart.com). Browse your system's app records, then check the cited source, version and available download links.
+
+[macOS Monterey](https://maclcv.tracerrecart.com/macos/monterey/) · [macOS Catalina](https://maclcv.tracerrecart.com/macos/catalina/)
+
+还在用旧版 macOS？打开对应系统的应用列表，核对版本、来源和已有下载入口。
+
+[Monterey 中文查询](https://maclcv.tracerrecart.com/zh/macos/monterey/) · [Catalina 中文查询](https://maclcv.tracerrecart.com/zh/macos/catalina/)
 
 ### Tech stack / 技术栈
 
